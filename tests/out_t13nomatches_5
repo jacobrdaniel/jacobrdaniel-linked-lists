@@ -1,0 +1,28 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t13nomatches_5
+# 
+# Commands on records not in list 
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 113 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 111 into list
+Did not find alert: 222
+Did not find destination IP: 333
+Did not remove alert with generator: 444
+Did not remove alert with IP: 555
+Scan found no alerts with >= 100 matches
+List contains 2 records.
+1: [111:100:1] (gen, sig, rev): Dest IP: 1500, Src: 2, Dest port: 1, Src: 1, Time: 2
+2: [113:100:1] (gen, sig, rev): Dest IP: 1500, Src: 2, Dest port: 1, Src: 1, Time: 1
+
+Queue empty, did not remove
+Queue is empty
+
+Number records in list: 2, queue size: 0
+Goodbye

@@ -1,0 +1,27 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t17qonepop
+# 
+# single dequeue no leak
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1504 onto queue
+Queue contains 1 record.
+1: [444:100:4] (gen, sig, rev): Dest IP: 1504, Src: 4, Dest port: 4, Src: 4, Time: 4
+
+Number records in list: 0, queue size: 1
+# 
+#    remove 444 from front
+# 
+Deleted front with IP addr: 1504
+# 
+#    queue is empty
+# 
+Queue is empty
+
+Number records in list: 0, queue size: 0
+Goodbye

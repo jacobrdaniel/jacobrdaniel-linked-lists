@@ -1,0 +1,73 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t19qdups
+# 
+# queue and remove 4 records.  Repeat test with IP 
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1705 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1505 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1305 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1105 onto queue
+# 
+#   print queue with 4 items
+# 
+Queue contains 4 records.
+1: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 1
+2: [17:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+3: [17:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+4: [17:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+
+Number records in list: 0, queue size: 4
+# 
+#   delete head 17
+# 
+Deleted front with IP addr: 1705
+Queue contains 3 records.
+1: [17:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+2: [17:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+3: [17:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+
+# 
+#   add more to queue but some duplicated destination IP addresses 
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1234 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1234 onto queue and removed old copy
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1234 onto queue and removed old copy
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1105 onto queue and removed old copy
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1305 onto queue and removed old copy
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1505 onto queue and removed old copy
+# 
+#   print queue with 4 items
+# 
+Queue contains 4 records.
+1: [15:1300:13] (gen, sig, rev): Dest IP: 1234, Src: 13, Dest port: 13, Src: 13, Time: 7
+2: [15:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 8
+3: [15:1100:11] (gen, sig, rev): Dest IP: 1305, Src: 11, Dest port: 11, Src: 11, Time: 9
+4: [15:1100:11] (gen, sig, rev): Dest IP: 1505, Src: 11, Dest port: 11, Src: 11, Time: 10
+
+# 
+#   delete head 
+# 
+Deleted front with IP addr: 1234
+Deleted front with IP addr: 1105
+Deleted front with IP addr: 1305
+Deleted front with IP addr: 1505
+Queue is empty
+
+Number records in list: 0, queue size: 0
+Queue empty, did not remove
+Goodbye

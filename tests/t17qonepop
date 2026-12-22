@@ -1,0 +1,28 @@
+Prof. Harlan Russell
+ECE 2230, MP2, Fall 2025
+t17qonepop
+
+single dequeue no leak
+
+ADDREAR
+444
+100
+4
+1504
+4
+4
+4
+4
+PRINTQ
+STATS
+
+   remove 444 from front
+
+RMFRONT
+
+   queue is empty
+
+PRINTQ
+STATS
+QUIT
+

@@ -1,0 +1,20 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t05oneaddremip_4
+# 
+# single remove no leak
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 555 into list
+[555:100:5] (gen, sig, rev): Dest IP: 1505, Src: 5, Dest port: 5, Src: 5, Time: 5
+Found 1 alerts matching IP 1505
+Removed 1 alerts matching IP 1505
+Did not find destination IP: 1505
+List is empty
+
+Number records in list: 0, queue size: 0
+Goodbye

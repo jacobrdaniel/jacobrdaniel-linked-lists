@@ -1,0 +1,26 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t10onescan_2
+# 
+# single insert and list no leak
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 333 into list
+List contains 1 record.
+1: [333:100:3] (gen, sig, rev): Dest IP: 1503, Src: 3, Dest port: 3, Src: 3, Time: 3
+
+#   
+#   scan for 1 record
+# 
+A set with generator 333 has 1 alerts
+Scan found 1 sets
+# 
+#   scan for 2 records
+# 
+Scan found no alerts with >= 2 matches
+# 
+Goodbye

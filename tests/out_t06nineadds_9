@@ -1,0 +1,84 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t06ninereqs_9
+# 
+# req 9 records already in order
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 3 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 5 into list
+#  
+#   List after insert 3 and 5
+#  
+List contains 2 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 7 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 9 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 11 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 13 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 15 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 17 into list
+#  
+#   list after insert 3, 5, 7, 8, 11, 13, 15, 17
+# 
+List contains 8 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+3: [7:700:7] (gen, sig, rev): Dest IP: 7505, Src: 7, Dest port: 7, Src: 7, Time: 7
+4: [9:900:9] (gen, sig, rev): Dest IP: 9505, Src: 9, Dest port: 9, Src: 9, Time: 9
+5: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 11
+6: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 13
+7: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 15
+8: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 17
+
+Number records in list: 8, queue size: 0
+# 
+#   add ninth alert
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 19 into list
+# 
+#   full list with 9 items
+# 
+List contains 9 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+3: [7:700:7] (gen, sig, rev): Dest IP: 7505, Src: 7, Dest port: 7, Src: 7, Time: 7
+4: [9:900:9] (gen, sig, rev): Dest IP: 9505, Src: 9, Dest port: 9, Src: 9, Time: 9
+5: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 11
+6: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 13
+7: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 15
+8: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 17
+9: [19:1900:19] (gen, sig, rev): Dest IP: 1905, Src: 19, Dest port: 19, Src: 19, Time: 19
+
+Number records in list: 9, queue size: 0
+# 
+#   find first item
+# 
+[3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+Found 1 alerts matching generator 3
+[3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+Found 1 alerts matching IP 3505
+# 
+#   find last item
+# 
+[19:1900:19] (gen, sig, rev): Dest IP: 1905, Src: 19, Dest port: 19, Src: 19, Time: 19
+Found 1 alerts matching generator 19
+[19:1900:19] (gen, sig, rev): Dest IP: 1905, Src: 19, Dest port: 19, Src: 19, Time: 19
+Found 1 alerts matching IP 1905
+# 
+Goodbye

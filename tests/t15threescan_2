@@ -1,0 +1,54 @@
+Prof. Harlan Russell
+ECE 2230, MP2, Fall 2025
+t15threescan_2
+
+single insert and list no leak
+
+ALERT
+333
+100
+3
+1503
+3
+3
+3
+1
+ALERT
+333
+100
+3
+1503
+3
+3
+3
+2
+ALERT
+333
+100
+3
+1503
+3
+3
+3
+3
+PRINT
+STATS
+  
+  scan for 1 record
+
+SCANGEN 1
+
+  scan for 2 records
+
+SCANGEN 2
+
+  scan for 3 records
+
+SCANGEN 3
+
+  scan for 4 records
+
+SCANGEN 4
+
+QUIT
+

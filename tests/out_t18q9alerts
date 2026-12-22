@@ -1,0 +1,76 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t18q9alerts
+# 
+# queue 9 records already in order
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 3505 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 5505 onto queue
+#  
+#   List after insert 3 and 5
+#  
+Queue contains 2 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 7505 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 9505 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1105 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1305 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1505 onto queue
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1705 onto queue
+#  
+#   queue after insert 3, 5, 7, 8, 11, 13, 15, 17
+# 
+Queue contains 8 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+3: [7:700:7] (gen, sig, rev): Dest IP: 7505, Src: 7, Dest port: 7, Src: 7, Time: 7
+4: [9:900:9] (gen, sig, rev): Dest IP: 9505, Src: 9, Dest port: 9, Src: 9, Time: 9
+5: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 11
+6: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 13
+7: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 15
+8: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 17
+
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Appended 1905 onto queue
+# 
+#   full list with 9 items
+# 
+Queue contains 9 records.
+1: [3:300:3] (gen, sig, rev): Dest IP: 3505, Src: 3, Dest port: 3, Src: 3, Time: 3
+2: [5:500:5] (gen, sig, rev): Dest IP: 5505, Src: 5, Dest port: 5, Src: 5, Time: 5
+3: [7:700:7] (gen, sig, rev): Dest IP: 7505, Src: 7, Dest port: 7, Src: 7, Time: 7
+4: [9:900:9] (gen, sig, rev): Dest IP: 9505, Src: 9, Dest port: 9, Src: 9, Time: 9
+5: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 11
+6: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 13
+7: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 15
+8: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 17
+9: [19:1900:19] (gen, sig, rev): Dest IP: 1905, Src: 19, Dest port: 19, Src: 19, Time: 19
+
+# 
+#   don't search in queue. so not found
+# 
+Did not find alert: 3
+Did not find destination IP: 3505
+# 
+#   don't search in queue. so not found
+# 
+Did not find alert: 19
+Did not find destination IP: 1905
+# 
+Number records in list: 0, queue size: 9
+Goodbye

@@ -1,0 +1,22 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t14emptylist_10000
+# 
+# Tests for case when the list is empty 
+# 
+Did not find alert: 222
+Did not find destination IP: 333
+Did not remove alert with generator: 444
+Did not remove alert with IP: 555
+Scan found no alerts with >= 100 matches
+List is empty
+
+Queue empty, did not remove
+Queue is empty
+
+Number records in list: 0, queue size: 0
+Goodbye

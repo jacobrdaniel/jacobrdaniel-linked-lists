@@ -1,0 +1,20 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t04oneaddremove_4
+# 
+# single remove no leak
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 444 into list
+[444:100:4] (gen, sig, rev): Dest IP: 1504, Src: 4, Dest port: 4, Src: 4, Time: 4
+Found 1 alerts matching generator 444
+Removed 1 alerts matching generator 444
+Did not find alert: 444
+List is empty
+
+Number records in list: 0, queue size: 0
+Goodbye

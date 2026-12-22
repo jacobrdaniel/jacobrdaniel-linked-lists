@@ -1,0 +1,111 @@
+Welcome to lab2.
+Sorted list: ALERT; LISTGEN x; LISTIP x; DELGEN x; DELIP x; SCANGEN x; PRINT
+Queue      : ADDREAR; RMFRONT; PRINTQ
+           : STATS; QUIT
+# Prof. Harlan Russell
+# ECE 2230, MP2, Fall 2025
+# t08addremove_4
+# 
+# insert and remove 4 records.  Repeat test with IP 
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 17 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 15 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 13 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 11 into list
+# 
+#   print list with 4 items
+# 
+List contains 4 records.
+1: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+2: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+3: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+4: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 1
+
+# 
+#   delete 17
+# 
+Removed 1 alerts matching generator 17
+List contains 3 records.
+1: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+2: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+3: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+
+# 
+#   delete 11
+# 
+Removed 1 alerts matching generator 11
+List contains 2 records.
+1: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+2: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+
+# 
+#   delete 15
+# 
+Removed 1 alerts matching generator 15
+List contains 1 record.
+1: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+
+# 
+#   delete 13
+# 
+Removed 1 alerts matching generator 13
+List is empty
+
+# 
+#   Start over with same list but now delete based on IP address
+# 
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 17 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 15 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 13 into list
+Generator component:Signature:Revision:Dest IP address:Source IP address:Destination port number:Source port number:Time:
+Inserted 11 into list
+# 
+#   print list with 4 items
+# 
+List contains 4 records.
+1: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+2: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+3: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+4: [17:1700:17] (gen, sig, rev): Dest IP: 1705, Src: 17, Dest port: 17, Src: 17, Time: 1
+
+Number records in list: 4, queue size: 0
+# 
+#   delete 1705
+# 
+Removed 1 alerts matching IP 1705
+List contains 3 records.
+1: [11:1100:11] (gen, sig, rev): Dest IP: 1105, Src: 11, Dest port: 11, Src: 11, Time: 4
+2: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+3: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+
+# 
+#   delete 1105
+# 
+Removed 1 alerts matching IP 1105
+List contains 2 records.
+1: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+2: [15:1500:15] (gen, sig, rev): Dest IP: 1505, Src: 15, Dest port: 15, Src: 15, Time: 2
+
+# 
+#   delete 1505
+# 
+Removed 1 alerts matching IP 1505
+List contains 1 record.
+1: [13:1300:13] (gen, sig, rev): Dest IP: 1305, Src: 13, Dest port: 13, Src: 13, Time: 3
+
+# 
+#   delete 1305
+# 
+Removed 1 alerts matching IP 1305
+List is empty
+
+Number records in list: 0, queue size: 0
+# 
+Goodbye
