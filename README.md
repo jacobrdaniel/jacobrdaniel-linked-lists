@@ -1,59 +1,97 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/grPAAP_q)
-# mp2
-MP2: Linked Lists
+# Linked Lists in C
 
-See the mp2.pdf found on canvas for details about the assignment requirements.
+A doubly linked list library in C, used to build a small manager for network intrusion alerts. Written for ECE 2230 at Clemson University (Fall 2025).
 
-You must first clone the template code.  
+## Features
 
-To clone and then later submit, review HW1 details on Canvas about how 
-to use gh and git.
+- Insert, remove and access items by position, from either end or the middle
+- Sorted insertion and searching with a comparison function you supply
+- An alert manager that keeps a list sorted by generator ID and a first-in, first-out queue with no duplicate destinations
 
-You may need to login if you find you get errors about permissions:
+## Build and run
 
-    gh auth login 
+You need Linux with GCC and Make.
 
-To check if you are loggged in use 
+```sh
+git clone https://github.com/jacobrdaniel/jacobrdaniel-linked-lists.git
+cd jacobrdaniel-linked-lists
+make
+./lab2 < testinput   # run the sample commands
+./lab2               # or type your own
+```
 
-    gh auth status
+An alert has eight numbers: generator ID, signature ID, revision, destination IP, source IP, destination port, source port and time. `ALERT` and `ADDREAR` ask for them one per line. IP addresses are plain integers here.
 
-To clone
+| Command | What it does |
+|---|---|
+| `ALERT` | Add an alert to the sorted list |
+| `LISTGEN x`, `LISTIP x` | Show alerts from generator `x` or to destination IP `x` |
+| `DELGEN x`, `DELIP x` | Delete those alerts |
+| `SCANGEN x` | Show generators that have at least `x` alerts |
+| `PRINT` | Print the sorted list |
+| `ADDREAR` | Add an alert to the back of the queue, replacing any with the same destination IP |
+| `RMFRONT` | Remove the alert at the front of the queue |
+| `PRINTQ` | Print the queue |
+| `STATS` | Show the size of the list and the queue |
+| `QUIT` | Free all memory and exit |
 
-On the github classroom page with the code look for the green "<> Code"
-button.  Select the "GitHub CLI" tab.  Use the copy icon to get the line that
-starts with (this is incomplete):
+## Using the library
 
-   gh repo clone clemson-ece-2230/mp2-more details
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include "llist.h"
 
-In a terminal on your Ubuntu machine, navigate to a mp2 folder and paste 
-the clone command.  Now you will have template files for the assignment.
+static int by_generator(const data_t *a, const data_t *b)
+{
+    if (a->generator_id == b->generator_id) return 0;
+    return a->generator_id < b->generator_id ? 1 : -1;   /* 1 puts a first */
+}
 
-To submit
+int main(void)
+{
+    llist_t *list = llist_construct(by_generator);
 
-In the directory with your code do:
+    int ids[] = {45, 12, 27};
+    for (int i = 0; i < 3; i++)
+    {
+        data_t *alert = calloc(1, sizeof(data_t));
+        alert->generator_id = ids[i];
+        llist_insert_sorted(list, alert);
+    }
 
-    git add lab2.c ids_support.c llist.c 
-    git add datatypes.h ids_support.h llist.h
-    git add mytestinput
+    printf("%d\n", llist_access(list, LLPOSITION_FRONT)->generator_id);   /* 12 */
 
-(you can name the mytestinput file anything you like. Do not submit driver.c)
+    free(llist_remove(list, LLPOSITION_BACK));   /* the caller frees removed items */
+    llist_destruct(list);                        /* frees everything still in the list */
+    return 0;
+}
+```
 
-    git commit -m "final mp2 code"
+To store something other than alerts, change `data_t` in [datatypes.h](datatypes.h). The full interface is in [llist.h](llist.h).
 
-(You can make the message anything you like.)
+## Tests
 
-    git push
+```sh
+sh run.sh       # run the 20 test cases
+perl check.pl   # compare the results with the expected output
+sh valrun.sh    # run the same cases under Valgrind
+make clean      # remove the output files and the built program
+```
 
-Notice you are not adding any of my testing scripts or testing files.  Just
-the code needed to compile and run your program with your one test input file
+## Files
 
-I will add additional testing files. To get them, first complete the Pull
-requests found on your github classroom page.  You need to merge the new files
-into your respository.  Then in your local terminal do:
+| File | Contents |
+|---|---|
+| `llist.c`, `llist.h` | The linked list library |
+| `ids_support.c`, `ids_support.h`, `datatypes.h` | The alert manager and its records |
+| `lab2.c` | The command-line program |
+| `driver.c` | A short example provided by the course |
+| `testinput`, `expectedoutput`, `tests/` | Test cases and expected output, mostly from the course |
+| `run.sh`, `check.pl`, `valrun.sh` | Test scripts |
 
-    git pull
+My [sorting project](https://github.com/jacobrdaniel/jacobrdaniel-sorting-algorithms) builds on this list.
 
-(Completing the Pull requests is not needed if you clone your repository from
-the template repository after the testing files have been added to the template 
-repository.)
+## License
 
+[MIT](LICENSE)
